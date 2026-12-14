@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kapsalon-de-la-rosa-eindhoven.krasnovaanastasiia.workers.dev/sitemap.xml
